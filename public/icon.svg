@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0D6E5C"/>
+  <rect x="32" y="32" width="448" height="448" rx="88" fill="url(#bgGrad)"/>
+  <defs>
+    <linearGradient id="bgGrad" x1="32" y1="32" x2="480" y2="480" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F7B66"/>
+      <stop offset="1" stop-color="#084C3F"/>
+    </linearGradient>
+  </defs>
+  <!-- Architectural residential tower -->
+  <path d="M136 392V164C136 155.163 143.163 148 152 148H272C280.837 148 288 155.163 288 164V392H136Z" fill="#FFFFFF"/>
+  <path d="M288 228H360C368.837 228 376 235.163 376 244V392H288V228Z" fill="#D1FAE5"/>
+  <!-- Roof accent -->
+  <path d="M168 120H256C260.418 120 264 123.582 264 128V148H160V128C160 123.582 163.582 120 168 120Z" fill="#A7F3D0"/>
+  <!-- Windows grid -->
+  <rect x="166" y="180" width="34" height="34" rx="6" fill="#0D6E5C"/>
+  <rect x="224" y="180" width="34" height="34" rx="6" fill="#0D6E5C"/>
+  <rect x="166" y="236" width="34" height="34" rx="6" fill="#0D6E5C"/>
+  <rect x="224" y="236" width="34" height="34" rx="6" fill="#0D6E5C"/>
+  <rect x="166" y="292" width="34" height="34" rx="6" fill="#0D6E5C"/>
+  <rect x="224" y="292" width="34" height="34" rx="6" fill="#0D6E5C"/>
+  <!-- Side wing windows -->
+  <rect x="314" y="256" width="34" height="34" rx="6" fill="#0D6E5C"/>
+  <rect x="314" y="312" width="34" height="34" rx="6" fill="#0D6E5C"/>
+  <!-- Entrance -->
+  <rect x="192" y="346" width="40" height="46" rx="6" fill="#084C3F"/>
+  <!-- Ground baseline -->
+  <rect x="112" y="388" width="288" height="14" rx="7" fill="#6EE7B7"/>
+</svg>

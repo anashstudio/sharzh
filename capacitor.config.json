@@ -1,0 +1,13 @@
+{
+  "appId": "ir.sharjban.app",
+  "appName": "شارژبان",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#F7F8FA",
+    "adjustMarginsForEdgeToEdge": "force"
+  }
+}
